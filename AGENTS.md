@@ -2,6 +2,14 @@
 
 lmmolecule is a static lmscript `_lmcode_` host embedding OpenMM 8.2.0 and Lepton for molecular dynamics, with worked examples that reproduce known results.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmmolecule
+depends_on: lmctl-ai/.github, lmctl-ai/lmcode-cpp, lmctl-ai/lmplot
+dependents: lmctl-ai/lmgallery
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first (60-second takeover, build/test, CI, open items).
